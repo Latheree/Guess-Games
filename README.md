@@ -2,7 +2,7 @@
 
 A simple Python number guessing game.
 This Guess the Num
-- Bignner
+- Beginner
 - Simple One.
 - Python
 
